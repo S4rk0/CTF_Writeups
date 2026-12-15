@@ -54,7 +54,7 @@ Una vez dentro, verificamos nuestra identidad en el sistema con `whoami`, confir
 whoami
 ```
 
-![Verificación de acceso root](img/image_Obtencion_de_acceso_root.png)
+![Verificación de acceso root](img/Obtencion_de_acceso_root.png)
 
 ---
 
