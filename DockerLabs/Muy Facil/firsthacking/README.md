@@ -34,7 +34,7 @@ Nos conectamos por FTP a la máquina víctima e introducimos `hola:)` como usuar
 ftp 172.17.0.2
 ```
 
-![Activación del backdoor en vsFTPd](img/Explotacion_de_vulnerabilidades.png)
+![Activación del backdoor en vsFTPd](img/Explotacion_de_vulnerabilidad.png)
 
 ---
 
