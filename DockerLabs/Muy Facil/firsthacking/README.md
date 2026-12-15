@@ -20,7 +20,7 @@ nmap -p- --open -sS --min-rate 5000 -n -Pn -sV 172.17.0.2
 El escaneo revela un único puerto abierto ejecutando una versión vulnerable de FTP:
 * **21/tcp:** `vsftpd 2.3.4`
 
-![Escaneo de puertos con Nmap](img/image_8yiw3e.png)
+![Escaneo de puertos con Nmap](img/Escaneo_de_puertos.png)
 
 ---
 
@@ -34,7 +34,7 @@ Nos conectamos por FTP a la máquina víctima e introducimos `hola:)` como usuar
 ftp 172.17.0.2
 ```
 
-![Activación del backdoor en vsFTPd](img/image_Du7aL8.png)
+![Activación del backdoor en vsFTPd](img/Explotacion_de_vulnerabilidades.png)
 
 ---
 
@@ -49,7 +49,7 @@ whoami
 
 Obtenemos acceso directo como **root** sin necesidad de escalar privilegios adicionales.
 
-![Acceso root mediante ncat en el puerto 6200](img/image_nvHWZg.png)
+![Acceso root mediante ncat en el puerto 6200](img/Obtencion_de_acceso_root.png)
 
 ---
 
