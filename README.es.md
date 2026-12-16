@@ -1,4 +1,4 @@
-**Idioma:** [🇺🇸 English](./README.md) | 🇪🇸 Español
+**Idioma:**  🇪🇸 Español | [🇺🇸 English](./README.md)
 
 ---
 
