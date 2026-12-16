@@ -1,4 +1,4 @@
-# Writeup: borazuwarahctf (DockerLabs)
+# Writeup: BorazuwarahCTF (DockerLabs)
 
 ## Información General
 * **Plataforma:** DockerLabs
